@@ -1,155 +1,157 @@
-// Action Movies Array (from action movies.png)
+// Action Movies Array (from action movies.jpg)
 const action = [
   {
-    movieId: "act-01",
-    title: "Havoc",
-    image: "havoc.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-01-01"
-  },
-  {
-    movieId: "act-02",
-    title: "Head of States",
-    image: "head of states.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-01-01"
-  },
-  {
-    movieId: "act-03",
-    title: "Alarum",
-    image: "imp_alarum_ver2.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-01-01"
-  },
-  {
-    movieId: "act-04",
-    title: "Absolute Dominion",
-    image: "absolute_dominion.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-01-01"
-  },
-  {
-    movieId: "act-05",
-    title: "The Accountant 2",
-    image: "accountant_two_ver3.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-01-01"
-  },
-  {
-    movieId: "act-06",
-    title: "Affinity",
-    image: "affinity.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-01-01"
-  },
-  {
-    movieId: "act-07",
-    title: "Afterburn",
-    image: "afterburn_ver4.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-01-01"
-  },
-  {
-    movieId: "act-08",
-    title: "Alarum",
-    image: "alarum.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-01-01"
-  },
-  {
-    movieId: "act-09",
-    title: "Avatar: Fire and Ash",
-    image: "avatar_fire_and_ash_ver2.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-12-19"
-  },
-  {
-    movieId: "act-10",
-    title: "Back in Action",
-    image: "back_in_action.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-01-01"
-  },
-  {
-    movieId: "act-11",
-    title: "The Bad Guys 2",
-    image: "bad_guys_two.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-08-01"
-  },
-  {
-    movieId: "act-12",
-    title: "Coyotes",
-    image: "coyotes.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-01-01"
-  },
-  {
-    movieId: "act-13",
-    title: "Cut",
-    image: "cut_ver2.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-01-01"
-  },
-  {
-    movieId: "act-14",
-    title: "Deathstalker",
-    image: "deathstalker_ver2.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-01-01"
-  },
-  {
-    movieId: "act-15",
-    title: "Diablo",
-    image: "diablo_ver2.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-01-01"
-  },
-  {
-    movieId: "act-16",
-    title: "The Old Guard 2",
-    image: "old gard 2.png",
-    rating: 0,
-    genre: "Action",
-    releaseDate: "2025-01-01"
-  },
-  {
-    movieId: "act-17",
+    "movie id": 1,
     title: "Shadow Force",
-    image: "shadow force.png",
+    image: "shadow force.jpeg",
     rating: 0,
     genre: "Action",
-    releaseDate: "2025-01-01"
+    "release date": "N/A",
   },
   {
-    movieId: "act-18",
+    "movie id": 2,
+    title: "Havoc",
+    image: "havoc.jpg",
+    rating: 0,
+    genre: "Action",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 3,
+    title: "Head of States",
+    image: "head of states.jpg",
+    rating: 0,
+    genre: "Action",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 4,
+    title: "Alarum",
+    image: "imp_alarum_ver2.jpg",
+    rating: 0,
+    genre: "Action",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 5,
+    title: "Absolute Dominion",
+    image: "absolute_dominion.jpg",
+    rating: 0,
+    genre: "Action",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 6,
+    title: "The Accountant 2",
+    image: "accountant_two_ver3.jpg",
+    rating: 0,
+    genre: "Action",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 7,
+    title: "Affinity",
+    image: "affinity.jpg",
+    rating: 0,
+    genre: "Action",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 8,
+    title: "Afterburn",
+    image: "afterburn_ver4.jpg",
+    rating: 0,
+    genre: "Action",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 9,
+    title: "Alarum",
+    image: "alarum.jpg",
+    rating: 0,
+    genre: "Action",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 10,
+    title: "Avatar: Fire and Ash",
+    image: "avatar_fire_and_ash_ver2.jpg",
+    rating: 0,
+    genre: "Action / Sci-Fi",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 11,
+    title: "Back in Action",
+    image: "back_in_action.jpg",
+    rating: 0,
+    genre: "Action",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 12,
+    title: "The Bad Guys 2",
+    image: "bad_guys_two.jpg",
+    rating: 0,
+    genre: "Action / Animation",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 13,
+    title: "Coyotes",
+    image: "coyotes.jpg",
+    rating: 0,
+    genre: "Action",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 14,
+    title: "Cut",
+    image: "cut_ver2.jpg",
+    rating: 0,
+    genre: "Action",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 15,
+    title: "Deathstalker",
+    image: "deathstalker_ver2.jpg",
+    rating: 0,
+    genre: "Action / Fantasy",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 16,
+    title: "Diablo",
+    image: "diablo_ver2.jpg",
+    rating: 0,
+    genre: "Action",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 17,
+    title: "The Old Guard 2",
+    image: "old gard 2.jpg",
+    rating: 0,
+    genre: "Action",
+    "release date": "N/A",
+  },
+  {
+    "movie id": 18,
     title: "Sinners",
-    image: "sinners.png",
+    image: "sinners.jpg",
     rating: 0,
-    genre: "Action",
-    releaseDate: "2025-03-07"
+    genre: "Action / Horror",
+    "release date": "N/A",
   },
   {
-    movieId: "act-19",
+    "movie id": 19,
     title: "Working Man",
-    image: "working man.png",
+    image: "working man.jpg",
     rating: 0,
-    genre: "Action",
-    releaseDate: "2025-01-01"
-  }
+    genre: "Action / Drama",
+    "release date": "N/A",
+  },
 ];
+
+export default action;

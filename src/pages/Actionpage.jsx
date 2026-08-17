@@ -4,7 +4,7 @@ function Actionpage(){
     return(
         <MovieSlide 
         movies={action} 
-        path="action"
+        path={"action"}
         category={"Action"}
         />
     );

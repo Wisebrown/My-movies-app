@@ -1,83 +1,76 @@
 // Sci-Fi Movies Array (from sciFi.png)
 const sciFi = [
   {
-    movieId: "sci-01",
+    movieId: 1,
     title: "Atlas",
-    image: "Atlas.png",
+    image: "Atlas.webp",
     rating: 0,
     genre: "Sci-Fi",
-    releaseDate: "2024-05-24"
+    "release date": "N/A",
   },
   {
-    movieId: "sci-02",
+    movieId: 2,
     title: "Doomsday",
-    image: "doomsday.png",
+    image: "doomsday.jfif",
     rating: 0,
     genre: "Sci-Fi",
-    releaseDate: "2025-01-01"
+    "release date": "N/A",
   },
   {
-    movieId: "sci-03",
+    movieId: 3,
     title: "Doomsday",
-    image: "doomsday.png",
+    image: "doomsday.jpg",
     rating: 0,
     genre: "Sci-Fi",
-    releaseDate: "2025-01-01"
+    "release date": "N/A",
   },
   {
-    movieId: "sci-04",
-    title: "Google",
-    image: "google.png",
+    movieId: 5,
+    title: "Tron Ares",
+    image: "tron_ares.jfif",
     rating: 0,
     genre: "Sci-Fi",
-    releaseDate: "2025-01-01"
+    "release date": "N/A",
   },
   {
-    movieId: "sci-05",
-    title: "Images",
-    image: "images.png",
-    rating: 0,
-    genre: "Sci-Fi",
-    releaseDate: "2025-01-01"
-  },
-  {
-    movieId: "sci-06",
+    movieId: 6,
     title: "The Amateur",
-    image: "amateur_ver2.png",
+    image: "amateur_ver2.jpg",
     rating: 0,
-    genre: "Sci-Fi",
-    releaseDate: "2025-04-11"
+    genre: "Sci-Fi / Thriller",
+    "release date": "N/A",
   },
   {
-    movieId: "sci-07",
+    movieId: 7,
     title: "American Sons",
-    image: "american_sons.png",
+    image: "american_sons.jpg",
     rating: 0,
-    genre: "Sci-Fi",
-    releaseDate: "2025-01-01"
+    genre: "Sci-Fi / Drama",
+    "release date": "N/A",
   },
   {
-    movieId: "sci-08",
+    movieId: 8,
     title: "Astronaut",
-    image: "astronaut_ver2.png",
+    image: "astronaut_ver2.jpg",
     rating: 0,
     genre: "Sci-Fi",
-    releaseDate: "2025-01-01"
+    "release date": "N/A",
   },
   {
-    movieId: "sci-09",
+    movieId: 9,
     title: "Captain America: Brave New World",
-    image: "captain_america_brave_new_world_ver9.png",
+    image: "captain_america_brave_new_world_ver9.jpg",
     rating: 0,
-    genre: "Sci-Fi",
-    releaseDate: "2025-02-14"
+    genre: "Sci-Fi / Action",
+    "release date": "N/A",
   },
   {
-    movieId: "sci-10",
+    movieId: 10,
     title: "Den of Thieves 2: Pantera",
-    image: "den_of_thieves_two_pantera_ver2.png",
+    image: "den_of_thieves_two_pantera_ver2.jpg",
     rating: 0,
-    genre: "Sci-Fi",
-    releaseDate: "2025-01-10"
-  }
+    genre: "Sci-Fi / Action",
+    "release date": "N/A",
+  },
 ];
+export default sciFi;
